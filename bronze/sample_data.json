@@ -1,0 +1,5 @@
+[
+    {"id": 1, "name": "John", "age": 25, "city": "New York"},
+    {"id": 2, "name": "Jane", "age": 30, "city": "Los Angeles"},
+    {"id": 3, "name": "Jim", "age": 22, "city": "Chicago"}
+]

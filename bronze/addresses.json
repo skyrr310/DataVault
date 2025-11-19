@@ -1,0 +1,5 @@
+[
+  {"address_id": 501, "user_id": 1, "city": "New York", "state": "NY"},
+  {"address_id": 502, "user_id": 2, "city": "Los Angeles", "state": "CA"},
+  {"address_id": 503, "user_id": 3, "city": "Chicago", "state": "IL"}
+]

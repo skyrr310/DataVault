@@ -1,0 +1,5 @@
+[
+  {"payment_id": 601, "order_id": 101, "amount": 250, "status": "Completed"},
+  {"payment_id": 602, "order_id": 102, "amount": 150, "status": "Pending"},
+  {"payment_id": 603, "order_id": 103, "amount": 300, "status": "Completed"}
+]

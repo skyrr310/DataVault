@@ -1,0 +1,4 @@
+review_id,product_id,user_id,rating,comment
+401,201,1,5,Excellent
+402,202,2,4,Good
+403,203,3,3,Average

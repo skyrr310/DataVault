@@ -1,0 +1,5 @@
+[
+  {"review_id": 401, "product_id": 201, "user_id": 1, "rating": 5, "comment": "Excellent"},
+  {"review_id": 402, "product_id": 202, "user_id": 2, "rating": 4, "comment": "Good"},
+  {"review_id": 403, "product_id": 203, "user_id": 3, "rating": 3, "comment": "Average"}
+]

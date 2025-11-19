@@ -1,0 +1,4 @@
+order_id,user_id,product_id,amount
+101,1,201,250
+102,2,202,150
+103,3,203,300
